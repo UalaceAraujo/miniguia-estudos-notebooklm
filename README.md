@@ -1,101 +1,84 @@
-# 🎮 Miniguia de Estudos: Unmasking the Actor Behind GTA 6’s Jason
+# Caderno de Pesquisa e Síntese de Inteligência: Grand Theft Auto VI
 
-> *Projeto desenvolvido por **Ualace De Araujo Serra** para o desafio prático da plataforma **DIO (Digital Innovation One)**, utilizando o **NotebookLM** como ferramenta de aprendizagem ativa, curadoria de fontes e síntese de conhecimento.*
-
----
-
-## 🎯 Contexto e Objetivos
-
-### Contexto
-O lançamento de **Grand Theft Auto VI (GTA 6)** é um dos maiores marcos da indústria de entretenimento e tecnologia. Este caderno foi estruturado no NotebookLM para analisar o panorama de desenvolvimento, as previsões financeiras bilionárias da Rockstar Games, o sistema de dois protagonistas (Jason e Lucia), a ambientação no estado fictício de Leonida (Vice City) e o impacto cultural do título.
-
-### Objetivos de Estudo
-- Analisar as inovações técnicas e mecânicas de gameplay de GTA VI em comparação com títulos anteriores (como Red Dead Redemption 2).
-- Mapear especulações e evidências sobre o elenco de dubladores/atores principais (com foco no personagem Jason).
-- Testar técnicas de **Engenharia de Prompts** para consolidar grandes volumes de dados (vídeos do YouTube, pesquisas de mercado e relatórios em PDF) em sínteses acionáveis.
-- Gerar materiais multimídia de revisão (resumos em áudio e vídeo) a partir das fontes compiladas.
+Documento técnico elaborado por **Ualace De Araujo Serra** para o desafio prático de inteligência artificial da plataforma **Digital Innovation One (DIO)**, aplicando o **Google NotebookLM** como ferramenta de curadoria informacional, sintetização analítica e modelagem de prompts para aprendizado acelerado.
 
 ---
 
-## 📑 Curadoria de Fontes
+## 1. Escopo e Objetivos do Projeto
 
-Foram selecionadas e carregadas **7 fontes abertas** (entre pesquisas do Deep Research e vídeos detalhados do YouTube):
+### Contexto Analítico
+O desenvolvimento de *Grand Theft Auto VI* representa um dos investimentos de maior capital e impacto na indústria contemporânea de entretenimento interativo. Este caderno de pesquisa no NotebookLM foi concebido para estruturar uma base de dados unificada a partir de relatórios de mercado, cronogramas de vazamentos técnicos, projeções financeiras para a Take-Two Interactive / Rockstar Games e análise comparativa de mecânicas de gameplay de títulos precedentes.
 
-1. **Relatório Técnico (PDF):** *Grand Theft Auto VI: Delineamento Estratégico* (Compilação com 41 fontes descobertas via Deep Research).
-2. **Vídeo / Documentário:** *GTA VI: The ULTIMATE Documentary!!*
-3. **Vídeo de Análise:** *GTA VI pode FATURAR 5 BILHÕES de dólares?*
-4. **Vídeo de Investigação:** *O MAIOR MISTÉRIO do GTA 6 ACABOU...*
-5. **Vídeo de Linha do Tempo:** *The ENTIRE GTA 6 Development Timeline...*
-6. **Vídeo Informativo:** *Tudo que a Rockstar já CONFIRMOU sobre GTA 6*
-7. **Vídeo de Cobertura:** *O QUE EU VOU PERDER se NÃO COMPRAR na Pré-Venda?*
-
----
-
-## 🧪 Engenharia de Prompts e "Cicatrizes" (Troubleshooting)
-
-Para extrair as melhores análises do NotebookLM, foram desenvolvidas e testadas perguntas estratégicas sobre os materiais carregados.
-
-### Perguntas Estratégicas Utilizadas
-
-1. **Gameplay & Mecânicas:**
-   > *"Quais são as principais novidades de gameplay inspiradas em Red Dead Redemption 2?"*
-   - **Objetivo:** Identificar a evolução do realismo de combate, física e interação com o ecossistema do jogo.
-
-2. **Narrativa & Elenco:**
-   > *"Como a relação entre os protagonistas Jason e Lucia afetará a história?"*
-   - **Objetivo:** Analisar a dinâmica de dupla, alternância de personagens e teorias sobre a identidade dos atores de voz.
-
-3. **Mapeamento & Ambientação:**
-   > *"O que as fontes dizem sobre o mapa de Leonida e Vice City?"*
-   - **Objetivo:** Extrair detalhes sobre a proporção geográfica, biomas e fidelidade com a Flórida real.
-
-### 💡 "Cicatrizes" e Aprendizados (Troubleshooting)
-- **Desafio:** Como a base continha fontes diversificadas (vídeos de análises financeiras + vazamentos de bastidores), os primeiros prompts retornavam respostas misturando especulação de fãs com dados consolidados.
-- **Solução:** Foi necessário restringir o escopo nos prompts exigindo a diferenciação explícita entre dados confirmados pela Rockstar Games e análises preditivas do mercado de games.
+### Metas Técnicas
+- **Auditoria Comparativa de Sistemas:** Contrastar a evolução das rotinas de inteligência artificial de NPCs, física veicular e densidade de malha procedural em relação a *Grand Theft Auto V* e *Red Dead Redemption 2*.
+- **Investigação de Metadados e Elenco:** Avaliar evidências documentais e comparativos de captura de movimento/voz (*motion capture*) referentes aos protagonistas Jason e Lucia.
+- **Engenharia de Prompts Aplicada:** Desenvolver diretrizes de *few-shot* e restrição de contexto para filtrar especulações não corroboradas de análises factuais confirmadas.
+- **Geração de Artefatos Derivados:** Produzir resumos executivos, matrizes comparativas e conteúdos estruturados de áudio/vídeo por meio do mecanismo de síntese do NotebookLM.
 
 ---
 
-## 📖 Miniguia de Estudo (Entrega Final)
+## 2. Curadoria da Base de Fontes
 
-### 1. Resumo Estruturado do Assunto
+A base de conhecimento foi alimentada com **7 documentos de referência primária e secundária**:
 
-* **Avanço Tecnológico & Escala:** GTA VI traz evoluções no sistema de IA de NPCs, física de veículos e destruição do cenário, aproveitando ao máximo a arquitetura dos consoles de atual geração.
-* **Projeção de Mercado:** Estimativas e relatórios de mercado apontam potencial de faturamento na casa dos bilhões de dólares já nos primeiros meses, impactando todo o setor de mídia.
-* **Protagonismo Duplo:** A dinâmica entre Jason e Lucia introduz uma mecânica de cooperação narrativa inédita para a franquia, influenciada pelo sistema de reputação e laços visto em *Red Dead Redemption 2*.
+1. **Relatório Técnico Consolidado (PDF):** *Grand Theft Auto VI: Delineamento Estratégico* (Sistematização de 41 fontes primárias via metodologias de Deep Research).
+2. **Registro Documental:** *GTA VI: The ULTIMATE Documentary!!* (Mapeamento cronológico de vazamentos e ciclos de desenvolvimento).
+3. **Análise Econômica de Mercado:** *GTA VI pode FATURAR 5 BILHÕES de dólares?* (Modelagem preditiva de receita de lançamento e vendas de ativos digitais).
+4. **Investigação de Dados:** *O MAIOR MISTÉRIO do GTA 6 ACABOU...* (Cruzamento de registros de sindicatos de atores e identificação de perfis de dublagem).
+5. **Linha do Tempo Corporativa:** *The ENTIRE GTA 6 Development Timeline...* (Revisão da cronologia de marcos de engenharia de software da Rockstar Games).
+6. **Compêndio Oficial:** *Tudo que a Rockstar já CONFIRMOU sobre GTA 6* (Especificações institucionais validadas pela desenvolvedora).
+7. **Pesquisa de Comportamento do Consumidor:** *O QUE EU VOU PERDER se NÃO COMPRAR na Pré-Venda?* (Análise de estratégias de monetização e canais de distribuição).
 
 ---
 
-### 2. Glossário de Conceitos
+## 3. Engenharia de Prompts e Resolução de Ambiguidade (Troubleshooting)
 
-| Termo / Conceito | Definição Rápida |
+A heterogeneidade das fontes exigiu a formulação de diretrizes de filtragem para impedir alucinações e distorções decorrentes de fóruns de especulação:
+
+### Consultas Analíticas Formuladas
+
+1. **Engenharia de Mecânicas e Simulação:**
+   > *"Com base estritamente nas fontes técnicas, quais módulos de simulação física e comportamento de inteligência artificial de NPCs foram refinados a partir do motor RAGE utilizado em Red Dead Redemption 2?"*
+   - **Propósito:** Isolar dados concretos de engine gráfica e rotinas de pathfinding de conjecturas conceituais.
+
+2. **Estrutura Narrativa e Mapeamento de Produção:**
+   > *"Quais são os registros documentais apontados sobre a dinâmica mecânica e narrativa entre Jason e Lucia, e quais correlações existem quanto à contratação de atores para captura de movimentos?"*
+   - **Propósito:** Rastrear a alternância sistêmica de personagens e cruzar metadados de produção.
+
+3. **Arquitetura Geográfica e Cartografia:**
+   > *"Qual é a configuração topográfica e a escala métrica atribuída ao estado de Leonida e Vice City segundo as análises cartográficas presentes no relatório?"*
+   - **Propósito:** Obter dimensões de biomas, densidade urbana e limites do mapa simulado.
+
+### Gestão de Ruído e Inconsistências
+- **Problema Detectado:** Fontes baseadas em vídeos de comentários combinavam vazamentos brutos de 2022 com projeções hipotéticas de analistas independentes.
+- **Mitigação Metodológica:** Inserção de diretivas imperativas de verificação no sistema de instrução, exigindo do modelo a categorização explícita das afirmações em três estratos: *(a) Informação Institucional Rockstar Games, (b) Dados Técnicos Extraídos de Vazamentos Verificados, e (c) Estimativa Hipotética de Terceiros*.
+
+---
+
+## 4. Sumário Estruturado de Conhecimento
+
+### Inovações Arquiteturais e Sistêmicas
+- **Ciclos Comportamentais de NPCs:** Integração de rotinas dinâmicas orientadas a estados, com reatividade ambiental ampliada, interações contextuais de multidão e densidade populacional adaptativa.
+- **Física e Deformação de Malhas:** Aprimoramento nos coeficientes de atrito veicular, dinâmica de fluidos e destruição parcial de geometrias em tempo real.
+- **Narrativa Sistêmica Integrada:** O protagonismo duplo entre Jason e Lucia emprega sistemas de inventário compartilhado e gatilhos de cooperação procedural inspirados na arquitetura de companion AI de títulos de ponta da produtora.
+
+---
+
+## 5. Glossário Terminológico
+
+| Conceito | Definição Operacional |
 | :--- | :--- |
-| **Leonida** | Estado fictício inspirado na Flórida onde se passam os eventos de GTA VI, abrigando Vice City. |
-| **Deep Research** | Método de busca aprofundada utilizado para agregar múltiplas referências técnicas e acadêmicas em uma única base. |
-| **Protagonismo Duplo** | Sistema de gameplay que permite alternar a jogabilidade entre dois personagens principais com narrativas entrelaçadas. |
-| **Atores de Voz / Mocap** | Profissionais que realizam a dublagem e a captura de movimentos faciais/corporais dos personagens do jogo. |
+| **Leonida** | Topônimo fictício correspondente ao território análogo à Flórida, servindo de matriz geográfica para os sistemas de jogo. |
+| **Deep Research** | Protocolo de busca iterativa e síntese de fontes heterogêneas para montagem de bases de conhecimento com alto rigor de validação. |
+| **Dual Character Architecture** | Sistema de alternância assíncrona entre duas entidades jogáveis com árvores de atributos e cronogramas de missão interdependentes. |
+| **Performance Capture** | Metodologia técnica que captura simultaneamente dados biométricos faciais, locomoção corporal e registro vocal para renderização em engines 3D. |
 
 ---
 
-### 3. Prompts Reutilizáveis para Revisão
+## 6. Prompts Padronizados para Consulta da Base
 
-Estes prompts foram formatados para rodar diretamente no NotebookLM e gerar revisões rápidas:
+Modelos de consultas estruturados para execução direta no ambiente do NotebookLM:
 
-* **Para Resumo Executivo:**
-  > `"Faça uma síntese em 5 pontos destacando apenas os fatos confirmados sobre GTA VI, desconsiderando rumores da comunidade."`
-
-* **Para Análise Narrativa:**
-  > `"Com base nos materiais, descreva como o vazamento de dados afetou o cronograma de desenvolvimento da Rockstar Games."`
-
-* **Para Estudo Técnico:**
-  > `"Gere uma tabela comparando as melhorias de física e IA mencionadas nos materiais em relação a GTA V e Red Dead Redemption 2."`
-
----
-
-## 🎙️ Recursos Adicionais Gerados no NotebookLM
-
-Além da documentação em texto, a base de conhecimento gerou os seguintes artefatos de áudio/vídeo no Estúdio:
-- 🔊 **Resumo em Áudio:** *"O vazamento bilionário do novo GTA"* (19:30 min)
-- 📹 **Resumo em Vídeo:** *"GTA VI: Explicação Completa"* (8:47 min)
-
----
-*Projeto desenvolvido por Ualace De Araujo Serra — [LinkedIn](https://www.linkedin.com/in/ualacearaujo)*
+- **Auditoria de Fatos:**
+  ```text
+  "Gere um sumário executivo contendo exclusivamente declarações públicas, notas fiscais da publicadora ou dados validados institucionalmente, omitindo todo conteúdo classificado como rumor de comunidade."
